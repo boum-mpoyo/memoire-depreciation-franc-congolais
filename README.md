@@ -11,11 +11,16 @@
 
 Ce dépôt présente un mémoire de fin de cycle réalisé à l'Université de Kamina, dans le cadre de l'obtention du grade de Bachelier en Sciences économiques et de gestion.
 
-- Auteur : Umbembe Mushikabenga
+---
+
+## Informations bibliographiques | Bibliographic Information
+
+- Auteur : Bosi Umbembe Mushikabenga
 - Directeur : Prof. Mukalay Mutombo Fulbert
 - Codirecteur : Ass. Dieu-merci Katshimpwe
 - Institution : Université de Kamina
-- Année : Août 2025
+- Date de soutenance : 20 août 2025
+- Année académique : 2024–2025
 
 ---
 
