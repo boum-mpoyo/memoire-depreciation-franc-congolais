@@ -82,8 +82,7 @@ Recommandations principales
 Document intégral
 
 Le mémoire complet est disponible au format PDF :
-
-"Consulter le mémoire intégral" (./memoire-original.pdf)
+[Consulter le mémoire complet (PDF)](./memoire-original.pdf)
 
 ---
 
