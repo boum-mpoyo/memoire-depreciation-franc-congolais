@@ -3,7 +3,7 @@
 *La dépréciation du franc congolais face au dollar américain et son impact sur la vie socio-économique de la population dans la ville de Kamina*
 
 <p align="center">
-  **UNIVERSITÉ DE KAMINA (UNIKAM)**  
+  UNIVERSITÉ DE KAMINA (UNIKAM)  
   Faculté des Sciences économiques et de gestion  
   Département de Gestion  
   Année académique 2025
